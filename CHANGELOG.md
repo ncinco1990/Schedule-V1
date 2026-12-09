@@ -1,0 +1,7 @@
+# Changelog
+## 2026-12-09 — Registros 001–003
+- Auditoría de GitHub y Vercel; identificación del commit original 37ed520d24be1ef7e55085644333ec548f6b0a9f.
+- Creada rama backup/schedule-v1-2026-12-09 en sesión previa y verificada por lectura.
+- Creada rama develop en sesión previa desde el commit original.
+- Confirmada coincidencia exacta del contenido HTML entre main, backup y develop antes de documentación.
+- Inicialización de los ocho archivos de control y registro de auditoría en develop. Sin cambios en main ni promoción de producción.

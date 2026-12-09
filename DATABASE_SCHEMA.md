@@ -1,0 +1,2 @@
+# Esquema de datos — conceptual, no aplicado
+Supabase PostgreSQL propuesto. Dominios: perfiles/settings, notas/adjuntos/categorías/proyectos/tareas/reportes, tarjetas/oraciones/ejercicios/progreso/errores, monitor de solicitudes y cuotas. Tablas por dominio con owner_id, RLS y políticas de almacenamiento privado. Definir sincronización, conflictos, exportación, retención y borrado. No hay migraciones ni tablas nuevas verificadas. Inventariar datos del sistema anterior y realizar backup antes de cambios.
