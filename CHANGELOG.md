@@ -20,3 +20,6 @@ Añadidas rutas auto/manual, filtros, contrato cuota global, batch y status a ai
 
 ## UI Preview V1.0
 Añadido hub/index.html, shell responsive con navegación, tema, notas de sesión, flashcards, builder y monitor de configuración. Preview verificado HTTP 200. No producción.
+
+## Voice-first Preview
+Home assistant, provisional animated SVG, browser STT/TTS, local guide, editable summary/manual English, session save and print. Preview HTTP 200; 5 isolated guide checks passed. No production promotion.
