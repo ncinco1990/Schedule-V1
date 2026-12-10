@@ -15,3 +15,9 @@
 | ENG-01 | 05 | Pendiente ENG-00/UI-01/AI-01 | Migración English Academy |
 | QA-01 | 07 | Pendiente módulos | Pruebas integrales |
 | REL-01 | 01+07 | Bloqueada QA-01 | Release autorizado por 00 |
+
+## AI-01 — criterios añadidos por aprobación del propietario (2026-12-09)
+- [ ] AI-01a: validar catálogo, modalidades, costos totales y privacidad para las ocho rutas auto; OpenRouter principal, Groq alternativo gratuito.
+- [ ] AI-01b: adaptar motor existente, persistir configuración, autenticar endpoints y aplicar cuota atómica global 50 solicitudes/día, incluidos reintentos/fallback; bloquear cualquier costo.
+- [ ] AI-01c: integrar monitor y probar límites concurrentes, rechazo de modelos de pago, falta de candidatos, fallos de proveedor, PDF/audio/visión y métricas reales.
+- [ ] AI-01d: configurar credenciales únicamente en servidor de entorno aislado; ejecutar pruebas reales sin cargos. Mantener dependencias y gate de release.
