@@ -27,3 +27,6 @@ Prototype isolated server AI engine committed to develop (42ab424c8cd23d8bdb716e
 
 ## Registro F06 — 2026-12-09
 Diseño de datos y seguridad documentado en DATABASE_SCHEMA.md (6508e181cbbba8c486bc1c0cde66383af1ca2dcc). Supabase free, único ScheduleApp INACTIVE; nuevo proyecto pendiente confirmación organización y gate F01. RLS/Auth/Storage/offline no implementados ni probados. main intacta. Siguiente: 01 cierra restauración; 06 crea proyecto aislado y ejecuta pruebas negativas RLS.
+
+## Autorización F06 — 2026-12-09
+Usuario autorizó expresamente crear kbc-personal-hub en la organización osxcvmqbuntekqteaiil, región us-east-1, exclusivamente sin costo, después de verificar cierre F01. No modificar ScheduleApp. Revalidación: F01 sigue abierta; no se creó proyecto ni se modificó Supabase. No volver a solicitar confirmación de organización; verificar cierre y costo antes de aprovisionar.
