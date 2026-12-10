@@ -36,3 +36,11 @@ Prueba local: node --check sobre JavaScript extraído del prototipo HTML, exit 0
 - CI: cero workflows push devueltos para commit evaluado. SSO Vercel habilitado; no equivale a Auth del Hub.
 - Revisión estática core.mjs: identidad depende de caller; duración de audio depende del caller; fallback limitado a HTTP 429/5xx, excepciones de red no continúan; fallo de record puede anular resultado. No se ejecutaron pruebas unitarias ni llamadas a proveedores.
 - QA-01 bloqueada: UI/PWA, notas, English, Auth/RLS, offline/sync, exportación, rendimiento y restauración integral no ejecutados. ZIP original y cierre F01 pendientes. No publicar. No se modificó producción.
+
+## F01 Registro 005 — 2026-12-09
+- PASS: main sigue en 37ed520d24be1ef7e55085644333ec548f6b0a9f; último deployment production READY y rollback candidate coincide.
+- FAIL: main sigue sin protección ni checks requeridos.
+- BLOCKED: git clone --mirror falla DNS github.com (exit 128); descarga alternativa codeload no disponible. Script PowerShell local entregado en chat para bundle, fsck, restauración mirror, comparación refs y blob; no ejecutado en Windows.
+- Vercel: equipo confirmado, respuesta sin billing/plan. Custom environments: cero, límite reportado cero. SSO habilitado. Documentación oficial confirma Hobby gratuito personal no comercial, restricciones de repos privados y autoría: https://vercel.com/docs/git ; https://vercel.com/docs/plans/hobby ; https://vercel.com/docs/deployments/environments . Aislamiento de datos no verificado.
+- Supabase: único ScheduleApp INACTIVE, coincide con referencia del HTML anterior. No se reactivó ni modificó; exportación pendiente. Datos locales y Google Drive/Calendar no respaldados. No se creó nuevo proyecto.
+- F01 NO-GO; ninguna modificación de main, producción, plan o visibilidad. Documentación en develop únicamente.
