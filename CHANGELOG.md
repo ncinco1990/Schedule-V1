@@ -5,3 +5,6 @@
 - Creada rama develop en sesión previa desde el commit original.
 - Confirmada coincidencia exacta del contenido HTML entre main, backup y develop antes de documentación.
 - Inicialización de los ocho archivos de control y registro de auditoría en develop. Sin cambios en main ni promoción de producción.
+
+## 2026-12-09 — UI preview
+Prototipo local aislado entregado en chat 02; sin integración en develop ni cambios a main. F03 permanece bloqueada. Solo documentación de control actualizada.
