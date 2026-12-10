@@ -33,3 +33,6 @@ Usuario autorizó expresamente crear kbc-personal-hub en la organización osxcvm
 
 ## Registro F07 — 2026-12-09
 QA preliminar ejecutada, NO-GO. Preview HTTP 200 sirve Schedule anterior; Hub no integrado. Backup Git idéntico, restauración independiente pendiente. QA-01 bloqueada por F01 y módulos. Ver TEST_REPORT.md. Siguiente: 01 cierra INF-04/05/06; 06 procede conforme autorización condicionada; 07 revalida candidato integrado. No publicar.
+
+## F01 Registro 005 — 2026-12-09
+F01 NO-GO. Main y último deployment production coinciden; main sin protección. Vercel plan no devuelto, compatibilidad Hobby personal documentada, cero custom environments. ScheduleApp INACTIVE sin modificación. Respaldo mirror bloqueado por DNS y ZIP alternativo no accesible. Script PowerShell entregado para crear y restaurar bundle localmente; evidencia pendiente. Datos/configuración e aislamiento efectivo pendientes. Mantener gate F01 para F06; no cambiar main, producción o visibilidad. Ver TEST_REPORT.md.
