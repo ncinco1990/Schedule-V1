@@ -29,3 +29,10 @@ Documentación de compatibilidad: https://vercel.com/docs/git y https://vercel.c
 
 ## UI preview — 2026-12-09
 Prueba local: node --check sobre JavaScript extraído del prototipo HTML, exit 0. No se ejecutaron pruebas de navegador, iPhone/iPad, WCAG, TTS, PWA ni integración. No se certifica F03.
+
+## F07 — QA preliminar 2026-12-09
+- PASS: main y backup idénticos (37ed520d24be1ef7e55085644333ec548f6b0a9f). develop +13/-0 antes de este registro.
+- PASS infraestructura: 10 previews recientes READY; último commit evaluado 4a993045121cadc07b806366395a58cb23e2e4bd. GET autenticado de raíz HTTP 200, título Personal Project Dashboard V16.6 - Schedule Sections. FAIL aceptación Hub: sirve aplicación anterior, no Hub integrado.
+- CI: cero workflows push devueltos para commit evaluado. SSO Vercel habilitado; no equivale a Auth del Hub.
+- Revisión estática core.mjs: identidad depende de caller; duración de audio depende del caller; fallback limitado a HTTP 429/5xx, excepciones de red no continúan; fallo de record puede anular resultado. No se ejecutaron pruebas unitarias ni llamadas a proveedores.
+- QA-01 bloqueada: UI/PWA, notas, English, Auth/RLS, offline/sync, exportación, rendimiento y restauración integral no ejecutados. ZIP original y cierre F01 pendientes. No publicar. No se modificó producción.
