@@ -8,3 +8,5 @@
 
 ## 2026-12-09 — UI preview
 Prototipo local aislado entregado en chat 02; sin integración en develop ni cambios a main. F03 permanece bloqueada. Solo documentación de control actualizada.
+
+- 2026-12-09 F06: diseño de seguridad, separación de dominios y contrato offline documentados; sin cambios de producción ni migraciones aplicadas.
