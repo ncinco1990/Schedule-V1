@@ -44,3 +44,6 @@ Prueba local: node --check sobre JavaScript extraído del prototipo HTML, exit 0
 - Vercel: equipo confirmado, respuesta sin billing/plan. Custom environments: cero, límite reportado cero. SSO habilitado. Documentación oficial confirma Hobby gratuito personal no comercial, restricciones de repos privados y autoría: https://vercel.com/docs/git ; https://vercel.com/docs/plans/hobby ; https://vercel.com/docs/deployments/environments . Aislamiento de datos no verificado.
 - Supabase: único ScheduleApp INACTIVE, coincide con referencia del HTML anterior. No se reactivó ni modificó; exportación pendiente. Datos locales y Google Drive/Calendar no respaldados. No se creó nuevo proyecto.
 - F01 NO-GO; ninguna modificación de main, producción, plan o visibilidad. Documentación en develop únicamente.
+
+## F03 — comprobaciones aisladas 2026-12-09
+8/8 aprobadas sobre las funciones incorporadas, ejecutadas con dependencias simuladas antes de commit cd82425c022f97bf60e9fc4db06e76b2554a4767: elegibilidad positiva, costo no cero rechazado, catálogo vencido rechazado, modalidad incorrecta rechazada, selección manual no autorizada rechazada, resultado sintético, registro de evento, rechazo de cuota agotada. No equivale a prueba del módulo completo ni de concurrencia persistente. No hubo llamadas reales, mediciones de latencia/precisión ni verificación de facturación.
