@@ -50,3 +50,6 @@ Prueba local: node --check sobre JavaScript extraído del prototipo HTML, exit 0
 
 ## UI Preview V1.0
 PASS: creación archivo hub/index.html en develop, commit be4f369c92aa3329664f2aada79bd099c76fca42; deployment dpl_AQJHsJCjXVwhNjShstqqaxpJhaBz READY, target no production; GET autenticado /hub/index.html 200 y título KBC Personal Hub — Preview. No se ejecutaron pruebas de interacción, accesibilidad WCAG, audio/TTS, iPhone/iPad ni integración API. Datos volátiles exclusivamente.
+
+## Voice-first Preview
+5/5 isolated guide checks passed: delivery category, first question, next question, retained answer, empty session. Preview dpl_FDvXpnhTa6arUb7v1ioUcFKYoZQU READY; GET /hub/index.html 200 and voice controls/guide/print markup present. Browser runtime, mic permission, TTS, print and iOS behavior not tested. No OpenRouter calls; no claim of full functional assistant.
