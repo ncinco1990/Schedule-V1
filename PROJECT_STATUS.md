@@ -18,3 +18,6 @@
 
 ## Registro 004 — Revalidación 2026-12-09
 F01 sigue en ejecución: respaldo Git existente confirmado por SHA, develop separado (un commit por delante de main antes de esta actualización), producción registrada READY y coincidente. Auditoría estática parcial completada; main sin protección. Reintento de respaldo externo bloqueado por DNS. Pendientes: bundle independiente, restauración funcional, respaldo de datos/configuración, auditoría integral, plan Vercel y acceso efectivo. Mantener main intacta; documentación únicamente en develop. Ver TEST_REPORT.md.
+
+## Registro UI/UX — 2026-12-09
+F03 continúa bloqueada por F01/F02. Se preparó un prototipo HTML local aislado (kbc-hub-preview.html, entregado en el chat 02; no incorporado al repositorio): navegación responsive, temas, idioma, notas volátiles, flashcards de ejemplo y TTS del navegador. Sintaxis JavaScript comprobada con node --check; ejecución en dispositivos, accesibilidad, PWA, seguridad e integraciones no verificadas. No se instalaron dependencias ni se desplegó código. Próximo: 01 completa INF-04/05/06; 06 valida DB-01; 02 retoma UI-01.
