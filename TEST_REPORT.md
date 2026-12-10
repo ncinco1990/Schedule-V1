@@ -26,3 +26,6 @@ Documentación de compatibilidad: https://vercel.com/docs/git y https://vercel.c
 - Seguridad: main sin protección ni checks requeridos. Búsqueda estática preliminar sin coincidencias de patrones JWT, claves Google estándar o claves privadas RSA/EC. No equivale a escaneo integral. CSP no encontrada en HTML; encabezados HTTP, historial, RLS y autenticación pendientes.
 - Reintento de git clone --mirror bloqueado por DNS. No existe bundle externo verificado ni prueba de restauración.
 - No se modificó main, backup, configuración Vercel ni producción. Documentación únicamente en develop; puede disparar preview automático.
+
+## UI preview — 2026-12-09
+Prueba local: node --check sobre JavaScript extraído del prototipo HTML, exit 0. No se ejecutaron pruebas de navegador, iPhone/iPad, WCAG, TTS, PWA ni integración. No se certifica F03.
