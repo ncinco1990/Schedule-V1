@@ -42,3 +42,6 @@ Propietario aprobó ocho motores auto (PDF, asistente voz, transcripción, Smart
 
 ## F03 — motor especializado 2026-12-09
 Commit cd82425c022f97bf60e9fc4db06e76b2554a4767 incorpora orquestador de ocho tareas, auto/manual, filtros de elegibilidad, contrato cuota global, batch y status. 8/8 comprobaciones aisladas de funciones con dependencias simuladas (no pruebas HTTP ni del módulo completo). Candidatos del catálogo público registrados. F03 parcial: faltan adapters, persistencia, UI, verificación efectiva de costo/privacidad, credenciales y benchmarks. No se modificó main ni se solicitó promoción. Mantener gate F01/F06.
+
+## UI/UX — Preview V1.0
+Interfaz responsive aislada hub/index.html incorporada a develop (be4f369c92aa3329664f2aada79bd099c76fca42). Vercel Preview READY, GET /hub/index.html HTTP 200, título confirmado. Navegación, tema, notas volátiles, flashcards, TTS y Sentence Builder de demostración; monitor de configuración sin telemetría. API key OpenRouter registrada sensitive en Preview según consulta previa; no se usó. Pendientes QA de interacción/dispositivos, i18n, PWA, Auth/RLS, persistencia, IA y migración English. No introducir datos reales. No se modificó main ni se promovió producción.
