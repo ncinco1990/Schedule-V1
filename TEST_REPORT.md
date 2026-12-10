@@ -47,3 +47,6 @@ Prueba local: node --check sobre JavaScript extraído del prototipo HTML, exit 0
 
 ## F03 — comprobaciones aisladas 2026-12-09
 8/8 aprobadas sobre las funciones incorporadas, ejecutadas con dependencias simuladas antes de commit cd82425c022f97bf60e9fc4db06e76b2554a4767: elegibilidad positiva, costo no cero rechazado, catálogo vencido rechazado, modalidad incorrecta rechazada, selección manual no autorizada rechazada, resultado sintético, registro de evento, rechazo de cuota agotada. No equivale a prueba del módulo completo ni de concurrencia persistente. No hubo llamadas reales, mediciones de latencia/precisión ni verificación de facturación.
+
+## UI Preview V1.0
+PASS: creación archivo hub/index.html en develop, commit be4f369c92aa3329664f2aada79bd099c76fca42; deployment dpl_AQJHsJCjXVwhNjShstqqaxpJhaBz READY, target no production; GET autenticado /hub/index.html 200 y título KBC Personal Hub — Preview. No se ejecutaron pruebas de interacción, accesibilidad WCAG, audio/TTS, iPhone/iPad ni integración API. Datos volátiles exclusivamente.
