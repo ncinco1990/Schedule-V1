@@ -17,3 +17,6 @@ Prototipo local aislado entregado en chat 02; sin integración en develop ni cam
 
 ## 2026-12-09 — F03 orquestador especializado
 Añadidas rutas auto/manual, filtros, contrato cuota global, batch y status a ai-engine/core.mjs. 8 comprobaciones aisladas aprobadas con mocks. Adaptadores, UI y pruebas reales pendientes. Sin promoción a producción.
+
+## UI Preview V1.0
+Añadido hub/index.html, shell responsive con navegación, tema, notas de sesión, flashcards, builder y monitor de configuración. Preview verificado HTTP 200. No producción.
