@@ -21,3 +21,6 @@ F01 sigue en ejecución: respaldo Git existente confirmado por SHA, develop sepa
 
 ## Registro UI/UX — 2026-12-09
 F03 continúa bloqueada por F01/F02. Se preparó un prototipo HTML local aislado (kbc-hub-preview.html, entregado en el chat 02; no incorporado al repositorio): navegación responsive, temas, idioma, notas volátiles, flashcards de ejemplo y TTS del navegador. Sintaxis JavaScript comprobada con node --check; ejecución en dispositivos, accesibilidad, PWA, seguridad e integraciones no verificadas. No se instalaron dependencias ni se desplegó código. Próximo: 01 completa INF-04/05/06; 06 valida DB-01; 02 retoma UI-01.
+
+## Registro F03 — 2026-12-09
+Prototype isolated server AI engine committed to develop (42ab424c8cd23d8bdb716e5ad6ec9340ee4a41da). F03 partial, not integrated or tested. Vercel environment list empty. Pending persistent atomic quota adapter, authenticated endpoints, audio validation/duration server-side, provider catalog verification, monitor UI/storage, privacy verification, automated and real benchmarks. F01 recovery gate remains. No production changes by F03.
