@@ -24,3 +24,6 @@
 
 ## F03 avance 2026-12-09
 AI-01a parcial: catálogo público consultado, candidatos documentados, faltan comprobación runtime, IDs exactos y privacidad/costo de endpoints. AI-01b parcial: orquestador y contrato de cuota incorporados; faltan adaptadores reales, configuración persistente, validación media y endpoints autenticados. AI-01c parcial: 8 comprobaciones aisladas con dependencias simuladas aprobadas; UI monitor, concurrencia y pruebas de integración pendientes. AI-01d pendiente credenciales y pruebas reales. No habilitar producción.
+
+## UI-01 — Preview V1.0
+Parcial: shell aislado hub/index.html desplegado Preview y verificado HTTP 200. Pendientes prueba de interacción/dispositivos, i18n, PWA, Auth/RLS, offline/sync, IA, PDF y migración English. No habilitar datos reales.
