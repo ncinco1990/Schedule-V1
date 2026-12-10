@@ -27,3 +27,6 @@ AI-01a parcial: catálogo público consultado, candidatos documentados, faltan c
 
 ## UI-01 — Preview V1.0
 Parcial: shell aislado hub/index.html desplegado Preview y verificado HTTP 200. Pendientes prueba de interacción/dispositivos, i18n, PWA, Auth/RLS, offline/sync, IA, PDF y migración English. No habilitar datos reales.
+
+## NOTES-01 — voice-first priority
+Partial: local guide and voice controls in Preview. Pending approved avatar asset, real audio capture and bilingual STT, authenticated AI conversation, persistent memory and consent, automatic summary/translation, daily PDF generation and Google Drive OAuth/idempotent upload, device QA. Keep 50 global requests/day and no paid models. No real data until security verified.
