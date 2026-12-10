@@ -30,3 +30,6 @@ Diseño de datos y seguridad documentado en DATABASE_SCHEMA.md (6508e181cbbba8c4
 
 ## Autorización F06 — 2026-12-09
 Usuario autorizó expresamente crear kbc-personal-hub en la organización osxcvmqbuntekqteaiil, región us-east-1, exclusivamente sin costo, después de verificar cierre F01. No modificar ScheduleApp. Revalidación: F01 sigue abierta; no se creó proyecto ni se modificó Supabase. No volver a solicitar confirmación de organización; verificar cierre y costo antes de aprovisionar.
+
+## Registro F07 — 2026-12-09
+QA preliminar ejecutada, NO-GO. Preview HTTP 200 sirve Schedule anterior; Hub no integrado. Backup Git idéntico, restauración independiente pendiente. QA-01 bloqueada por F01 y módulos. Ver TEST_REPORT.md. Siguiente: 01 cierra INF-04/05/06; 06 procede conforme autorización condicionada; 07 revalida candidato integrado. No publicar.
