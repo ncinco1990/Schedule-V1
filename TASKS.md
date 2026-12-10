@@ -21,3 +21,6 @@
 - [ ] AI-01b: adaptar motor existente, persistir configuración, autenticar endpoints y aplicar cuota atómica global 50 solicitudes/día, incluidos reintentos/fallback; bloquear cualquier costo.
 - [ ] AI-01c: integrar monitor y probar límites concurrentes, rechazo de modelos de pago, falta de candidatos, fallos de proveedor, PDF/audio/visión y métricas reales.
 - [ ] AI-01d: configurar credenciales únicamente en servidor de entorno aislado; ejecutar pruebas reales sin cargos. Mantener dependencias y gate de release.
+
+## F03 avance 2026-12-09
+AI-01a parcial: catálogo público consultado, candidatos documentados, faltan comprobación runtime, IDs exactos y privacidad/costo de endpoints. AI-01b parcial: orquestador y contrato de cuota incorporados; faltan adaptadores reales, configuración persistente, validación media y endpoints autenticados. AI-01c parcial: 8 comprobaciones aisladas con dependencias simuladas aprobadas; UI monitor, concurrencia y pruebas de integración pendientes. AI-01d pendiente credenciales y pruebas reales. No habilitar producción.
