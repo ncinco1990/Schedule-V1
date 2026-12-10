@@ -45,3 +45,6 @@ Commit cd82425c022f97bf60e9fc4db06e76b2554a4767 incorpora orquestador de ocho ta
 
 ## UI/UX — Preview V1.0
 Interfaz responsive aislada hub/index.html incorporada a develop (be4f369c92aa3329664f2aada79bd099c76fca42). Vercel Preview READY, GET /hub/index.html HTTP 200, título confirmado. Navegación, tema, notas volátiles, flashcards, TTS y Sentence Builder de demostración; monitor de configuración sin telemetría. API key OpenRouter registrada sensitive en Preview según consulta previa; no se usó. Pendientes QA de interacción/dispositivos, i18n, PWA, Auth/RLS, persistencia, IA y migración English. No introducir datos reales. No se modificó main ni se promovió producción.
+
+## Voice-first Preview — 2026-12-09
+hub/index.html updated commit 9f49ce52037167e46107381a9bc71de25605fa9c; Preview READY and HTTP 200. Home is now assistant with provisional SVG avatar, browser SpeechRecognition and TTS controls, local rule-based sequential jobsite questions, editable summary and manual English, session-only save and print. User asked for approved realistic avatar, dynamic AI questions, persistent learning, automatic Spanish summary/English translation and daily Google Drive PDF; these remain pending. No raw audio saved. Browser speech provider may process audio externally; test data only. No real API calls or production changes. F01/F06 gates remain.
