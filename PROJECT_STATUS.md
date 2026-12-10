@@ -15,3 +15,6 @@
 
 ## Siguiente tarea
 01: completar respaldo independiente, restauración aislada, validación de acceso y entorno de desarrollo. No reemplazar producción. Después, informar a 00 y 06.
+
+## Registro 004 — Revalidación 2026-12-09
+F01 sigue en ejecución: respaldo Git existente confirmado por SHA, develop separado (un commit por delante de main antes de esta actualización), producción registrada READY y coincidente. Auditoría estática parcial completada; main sin protección. Reintento de respaldo externo bloqueado por DNS. Pendientes: bundle independiente, restauración funcional, respaldo de datos/configuración, auditoría integral, plan Vercel y acceso efectivo. Mantener main intacta; documentación únicamente en develop. Ver TEST_REPORT.md.
