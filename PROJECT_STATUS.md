@@ -24,3 +24,6 @@ F03 continúa bloqueada por F01/F02. Se preparó un prototipo HTML local aislado
 
 ## Registro F03 — 2026-12-09
 Prototype isolated server AI engine committed to develop (42ab424c8cd23d8bdb716e5ad6ec9340ee4a41da). F03 partial, not integrated or tested. Vercel environment list empty. Pending persistent atomic quota adapter, authenticated endpoints, audio validation/duration server-side, provider catalog verification, monitor UI/storage, privacy verification, automated and real benchmarks. F01 recovery gate remains. No production changes by F03.
+
+## Registro F06 — 2026-12-09
+Diseño de datos y seguridad documentado en DATABASE_SCHEMA.md (6508e181cbbba8c486bc1c0cde66383af1ca2dcc). Supabase free, único ScheduleApp INACTIVE; nuevo proyecto pendiente confirmación organización y gate F01. RLS/Auth/Storage/offline no implementados ni probados. main intacta. Siguiente: 01 cierra restauración; 06 crea proyecto aislado y ejecuta pruebas negativas RLS.
